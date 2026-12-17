@@ -1,0 +1,218 @@
+[
+  {
+    "run": "X0_seed42",
+    "model": "X0",
+    "sha256": "349e63e43788be987e8aa68af51a5d2c90f1fb3821d5ed0452b96bff08148391",
+    "filename": "X0_Baseline_best.pth",
+    "archived": [
+      61.21619806904209,
+      75.9429863747268,
+      46.799727131582195,
+      11.884175918710268
+    ]
+  },
+  {
+    "run": "X0_seed123",
+    "model": "X0",
+    "sha256": "1fe22517658e695b39581669f384ccc8370f59a27fe6443cac9dad4fa519e9d4",
+    "filename": "X0_Baseline_seed123_best.pth",
+    "archived": [
+      60.89603123124467,
+      75.69612545821258,
+      46.67428472857745,
+      11.918206667422622
+    ]
+  },
+  {
+    "run": "X0_seed2026",
+    "model": "X0",
+    "sha256": "14777a2033229218b15c94670c1881cd7a7305c65adb2436e82e6eff99389a1b",
+    "filename": "X0_Baseline_seed2026_best.pth",
+    "archived": [
+      60.79110907885697,
+      75.61501257773115,
+      47.06115644448829,
+      12.130010850508738
+    ]
+  },
+  {
+    "run": "X0-decoder_seed42",
+    "model": "X0-decoder",
+    "sha256": "ba6c281bcee242a3cc6fcb9beedfb07eec8f18a194e006bd786e0b355cbacb9d",
+    "filename": "X0_Decoder_Control_seed42_best.pth",
+    "archived": [
+      84.5731,
+      91.6418,
+      63.6278,
+      36.993
+    ]
+  },
+  {
+    "run": "X0-decoder_seed123",
+    "model": "X0-decoder",
+    "sha256": "7f843ea5d3bb43a0bd8dff7101ff0c4f87221782a83138d3b15d2cca0e08c7fe",
+    "filename": "X0_Decoder_Control_seed123_best.pth",
+    "archived": [
+      84.3921,
+      91.5355,
+      63.6819,
+      37.1127
+    ]
+  },
+  {
+    "run": "X0-decoder_seed2026",
+    "model": "X0-decoder",
+    "sha256": "2ed25b4eb081c94f98b0a16059a4b37d5bde3f4d8bf1980a314e0fa6bf038a18",
+    "filename": "X0_Decoder_Control_seed2026_best.pth",
+    "archived": [
+      84.5406,
+      91.6228,
+      63.8342,
+      37.1725
+    ]
+  },
+  {
+    "run": "X1_seed42",
+    "model": "X1",
+    "sha256": "0f8839e880b9606aa98e85f8f29633b5b584064385b63420ba4a5e07aeb6ffb2",
+    "filename": "X1_seed42_best.pth",
+    "archived": [
+      81.09164263379509,
+      89.55867979512576,
+      58.74443631494414,
+      33.84164138671025
+    ]
+  },
+  {
+    "run": "X1_seed123",
+    "model": "X1",
+    "sha256": "ffd17ecef606cbae017e8c2422d8e4c2314a3b82b015e6618953dbd484425e74",
+    "filename": "X1_seed123_best.pth",
+    "archived": [
+      81.16479354314185,
+      89.60327390641947,
+      58.78448671483786,
+      33.80922421158354
+    ]
+  },
+  {
+    "run": "X1_seed2026",
+    "model": "X1",
+    "sha256": "bf3da5cd7dc9272aac6c981012586e06549481ed346056410c46bb0956c30bc5",
+    "filename": "X1_seed2026_best.pth",
+    "archived": [
+      82.03905920918659,
+      90.13346818041887,
+      59.284532563064616,
+      34.46855968461667
+    ]
+  },
+  {
+    "run": "X2-region_seed42",
+    "model": "X2-region",
+    "sha256": "0daa116be7959c3540c6328e0ac1fe3fd0120877d8290be99824f4f71561f4ff",
+    "filename": "X2_Region_Supervision_PIL_seed42_best.pth",
+    "archived": [
+      80.95425898787441,
+      89.47483080899087,
+      59.07644150005237,
+      33.999860653334686
+    ]
+  },
+  {
+    "run": "X2-region_seed123",
+    "model": "X2-region",
+    "sha256": "64726f90e0c9d14840e786e52a51b5a58c3f88bad9c606105c33ba01f680b112",
+    "filename": "X2_Region_Supervision_seed123_DiceA_best.pth",
+    "archived": [
+      81.64298407998376,
+      89.89390263478195,
+      59.378264581825135,
+      34.61649845746373
+    ]
+  },
+  {
+    "run": "X2-region_seed2026",
+    "model": "X2-region",
+    "sha256": "6fcd47fe67b23039c61fda9fe4054555a68564787a6c78981520aa1e3e74d22a",
+    "filename": "X2_Region_Supervision_seed2026_DiceA_best.pth",
+    "archived": [
+      81.18443597875137,
+      89.61524215615417,
+      57.43615812117601,
+      33.273543533225315
+    ]
+  },
+  {
+    "run": "X2_seed42",
+    "model": "X2",
+    "sha256": "aeb1ba992bfc3d5c3ad842a90101cd84640c68124fb4a7c05c0d971fc4c243e0",
+    "filename": "X2_Edge_Supervision_seed42_best.pth",
+    "archived": [
+      81.59055317457519,
+      89.86211154085508,
+      59.403851795099726,
+      34.876483617495055
+    ]
+  },
+  {
+    "run": "X2_seed123",
+    "model": "X2",
+    "sha256": "d1c7c52ce1cd30a232c93c0136eed2b7553ecb66678390aeb4f862542fad3457",
+    "filename": "X2_Edge_Supervision_seed123_best.pth",
+    "archived": [
+      81.53885658182912,
+      89.83074771239956,
+      58.99591134485339,
+      34.326733955081245
+    ]
+  },
+  {
+    "run": "X2_seed2026",
+    "model": "X2",
+    "sha256": "8d7bcde031be273a96ab95a9f2fbefa0250308f6d435d40cb02873abbdaeccc8",
+    "filename": "X2_Edge_Supervision_seed2026_best.pth",
+    "archived": [
+      81.73204695242633,
+      89.94786320709012,
+      59.479639987738494,
+      34.72418558792275
+    ]
+  },
+  {
+    "run": "X2-shallow_seed42",
+    "model": "X2-shallow",
+    "sha256": "9f49bccada554bc596b8a229618178e96caa915d53773fe584ce6160c0b6ad68",
+    "filename": "X2_Shallow_Feature_PIL_seed42_DiceA_best.pth",
+    "archived": [
+      82.29044136563415,
+      90.28497631964754,
+      60.34882958404791,
+      35.06480028958496
+    ]
+  },
+  {
+    "run": "X2-shallow_seed123",
+    "model": "X2-shallow",
+    "sha256": "c7ea667269a37d74ae89f19723be7b4ef2f983f01e52be45587cbca16a925ab9",
+    "filename": "X2_Shallow_Feature_PIL_seed123_DiceA_best.pth",
+    "archived": [
+      82.31278611164271,
+      90.29842328832362,
+      59.7413288797221,
+      34.9004799951322
+    ]
+  },
+  {
+    "run": "X2-shallow_seed2026",
+    "model": "X2-shallow",
+    "sha256": "1847f98a570e9b63db1753cad8aa7d3271cab64c85bd4c39e2209bfd3dc95699",
+    "filename": "X2_Shallow_Feature_PIL_seed2026_DiceA_best.pth",
+    "archived": [
+      82.51526699386399,
+      90.42012528230258,
+      60.442650440496394,
+      35.46951289634397
+    ]
+  }
+]
